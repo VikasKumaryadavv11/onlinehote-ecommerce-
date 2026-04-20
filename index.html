@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@200;300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#233a65",
+                        "error": "#ba1a1a",
+                        "tertiary": "#485e8b",
+                        "on-surface": "#1b1c19",
+                        "surface-container-highest": "#e4e2dd",
+                        "primary": "#775a19",
+                        "on-secondary-fixed-variant": "#474747",
+                        "surface-dim": "#dbdad5",
+                        "tertiary-fixed-dim": "#b0c6f9",
+                        "inverse-surface": "#30312e",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "secondary": "#5f5e5e",
+                        "tertiary-container": "#8fa5d6",
+                        "background": "#fbf9f4",
+                        "on-primary-fixed": "#261900",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "primary-fixed": "#ffdea5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#4e3700",
+                        "tertiary-fixed": "#d8e2ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#e9c176",
+                        "on-tertiary-fixed": "#001a41",
+                        "surface-tint": "#775a19",
+                        "secondary-container": "#e4e2e1",
+                        "outline": "#7f7667",
+                        "surface-container": "#f0eee9",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#4e4639",
+                        "secondary-fixed": "#e4e2e1",
+                        "primary-fixed-dim": "#e9c176",
+                        "on-secondary-container": "#656464",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-container-high": "#eae8e3",
+                        "on-background": "#1b1c19",
+                        "outline-variant": "#d1c5b4",
+                        "on-tertiary-fixed-variant": "#304671",
+                        "on-error": "#ffffff",
+                        "primary-container": "#c5a059",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-variant": "#e4e2dd",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface": "#fbf9f4",
+                        "surface-bright": "#fbf9f4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-shadow {
+            box-shadow: 0 10px 40px rgba(27, 28, 25, 0.04);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopAppBar Component -->
+    <header class="bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl sticky top-0 z-50 shadow-none">
+        <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-stone-600 cursor-pointer">menu</span>
+            </div>
+            <div class="text-2xl font-headline tracking-widest text-stone-900 dark:text-stone-100 uppercase">Radhe
+                Krishna</div>
+            <nav class="hidden md:flex gap-12 items-center">
+                <a class="font-label text-sm tracking-[0.1em] uppercase text-stone-600 hover:text-[#C5A059] transition-colors duration-300"
+                    href="#">The Estate</a>
+                <a class="font-label text-sm tracking-[0.1em] uppercase text-[#C5A059] border-b border-[#C5A059] transition-colors duration-300"
+                    href="#">Suites &amp; Villas</a>
+                <a class="font-label text-sm tracking-[0.1em] uppercase text-stone-600 hover:text-[#C5A059] transition-colors duration-300"
+                    href="#">Experience</a>
+            </nav>
+            <button
+                class="bg-primary text-on-primary px-8 py-2.5 font-label text-xs tracking-widest transition-transform duration-200 active:scale-95">RESERVE</button>
+        </div>
+    </header>
+    <main class="min-h-screen pb-32">
+        <!-- Hero Section -->
+        <section class="relative h-[530px] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-black/20 z-10"></div>
+            <img class="absolute inset-0 w-full h-full object-cover"
+                data-alt="Luxurious minimalist hotel suite with large floor to ceiling windows overlooking a serene ocean at dawn, soft warm natural lighting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwKaT7EtuimC6Y9hFZ4Lv9m1UFAySy6am4wEGu2nZWWouuLRkwQF2zAGQBMYaJ-6B3Qc7WpGX363Fk0GE5sCFO38_f6DAjmiW1JefCJdKgVBEVmehGf1M_ABKqSd06gpkNmPLdValsig8mtTc1tbf-7PCrLaf7mB61ZK0ESmW-X3mGwV2OJwFwhrkmnPFzhkfEQTnWgJa5k8IQIcNTjn0Q3dgaKGntqpgW9c0IQTS8UDJrq2w19jXzOV7NeJ-KS1Fyqe3zmEYB5n2N" />
+            <div class="relative z-20 text-center px-6">
+                <span class="font-label text-xs tracking-[0.3em] uppercase text-white/90 mb-4 block">The Art of
+                    Sanctuary</span>
+                <h1 class="font-headline text-5xl md:text-7xl text-white tracking-tighter mb-6">Suites &amp; Villas</h1>
+                <div class="h-12 w-px bg-primary-container mx-auto"></div>
+            </div>
+        </section>
+        <!-- Room Catalog: Asymmetric Grid -->
+        <section class="max-w-screen-2xl mx-auto px-8 mt-24">
+            <!-- Deluxe Room: Left Heavy -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-40">
+                <div class="md:col-span-7 relative group">
+                    <div
+                        class="absolute -inset-4 bg-surface-container-low -z-10 transition-transform group-hover:scale-105 duration-700">
+                    </div>
+                    <img class="w-full aspect-[4/3] object-cover editorial-shadow"
+                        data-alt="Interior of a luxury deluxe hotel room with soft cream linen bedding, warm wooden accents, and a minimal reading chair"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Qt4Pqcu8jj2A7CjfRZl7sL96_asy_lXkp9hQWbOi21g_EXSIlTAY_qsB40IZE_mhBoa9DCslLw_E8YjexuVZZHC1Y5J4fZBjw2A-2ic13DotAn5s0GfpB9qS0rC2_tGceCNDh4fvTYP15yxxf2RThakbWwR2vxyz80Y-taPnNkqISApSh42hSL6qKH_asDBshydnSwKwVnTMHOKBh5iozbVdg4puOL2fkNjloTycGZLOujcC1By93YGpq0q-FNUB2885lGaAVuhp" />
+                </div>
+                <div class="md:col-span-5 md:pl-12">
+                    <span class="font-label text-xs tracking-widest text-primary mb-3 block">TIER I</span>
+                    <h2 class="font-headline text-4xl mb-6 text-on-surface">Deluxe Heritage</h2>
+                    <p class="text-secondary font-light leading-relaxed mb-8 text-lg">A sophisticated retreat designed
+                        with the modern minimalist in mind. Natural textures of stone and linen create a dialogue with
+                        the surrounding landscape.</p>
+                    <div class="flex flex-wrap gap-6 mb-10">
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">wifi</span>
+                            <span class="text-xs uppercase tracking-wider font-label">Hi-Speed Wi-Fi</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">king_bed</span>
+                            <span class="text-xs uppercase tracking-wider font-label">King Bed</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">landscape</span>
+                            <span class="text-xs uppercase tracking-wider font-label">Estate View</span>
+                        </div>
+                    </div>
+                    <button
+                        class="group flex items-center gap-4 text-on-surface font-label text-sm tracking-widest uppercase transition-all">
+                        View Details
+                        <div class="w-12 h-px bg-primary-container transition-all group-hover:w-20"></div>
+                    </button>
+                </div>
+            </div>
+            <!-- Presidential Suite: Right Heavy -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-40">
+                <div class="md:col-span-5 md:order-1 order-2 md:pr-12">
+                    <span class="font-label text-xs tracking-widest text-primary mb-3 block">TIER III</span>
+                    <h2 class="font-headline text-4xl mb-6 text-on-surface">The Presidential Sanctum</h2>
+                    <p class="text-secondary font-light leading-relaxed mb-8 text-lg">Our most expansive offering.
+                        Features private infinity pool, a dedicated butler service, and panoramic ocean vistas that blur
+                        the line between interior and exterior.</p>
+                    <div class="flex flex-wrap gap-6 mb-10">
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">pool</span>
+                            <span class="text-xs uppercase tracking-wider font-label">Private Pool</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">wine_bar</span>
+                            <span class="text-xs uppercase tracking-wider font-label">Premium Bar</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-500">
+                            <span class="material-symbols-outlined text-[20px]">waves</span>
+                            <span class="text-xs uppercase tracking-wider font-label">Ocean View</span>
+                        </div>
+                    </div>
+                    <button
+                        class="group flex items-center gap-4 text-on-surface font-label text-sm tracking-widest uppercase transition-all">
+                        View Details
+                        <div class="w-12 h-px bg-primary-container transition-all group-hover:w-20"></div>
+                    </button>
+                </div>
+                <div class="md:col-span-7 md:order-2 order-1 relative group">
+                    <div
+                        class="absolute -inset-4 bg-surface-container-high -z-10 transition-transform group-hover:-translate-y-2 duration-700">
+                    </div>
+                    <img class="w-full aspect-[4/3] object-cover editorial-shadow"
+                        data-alt="Ultra-luxury presidential suite living area with floor to ceiling windows, white marble floors, and golden light filtering through sheer curtains"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQgNuDUtqwyYyP-dSYqCcrTMfF8BFvjmyikkW6czJP7zgom1Alldd8aXoxvWe5U4Nao6KFTwr36mIvrg9njSzOMlDGovXkN3xSlPno5i8pT38xP-g8KqawYw8fAoSLryUZDBryBd63xx2dsjrYkqVXEir5NnWWjNeUCmhOoLgHHw8jtfi_uWo-ZRZ1sCMgBOJxwfK4OGMLRFKNONlmtqBpkf9W03BuhGZnHcSNLzYv_HojcqMDa6h0wlAGqqy4EpF59CHXOZy2NuL2" />
+                </div>
+            </div>
+            <!-- Bento-Style Grid for Other Accommodations -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Signature Suite -->
+                <div class="group">
+                    <div class="overflow-hidden mb-6">
+                        <img class="w-full aspect-video object-cover transition-transform duration-1000 group-hover:scale-105"
+                            data-alt="Signature suite bedroom with dark wood accents and warm ambient lighting, king sized bed with high thread count sheets"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYeYEBobvDcSePwsPKC2vdtfMBpIuDJqXRVazOJlDCzn_0BqtafgiR9Be6y1YgIq1AxlrJ3AEIfs_Zy_5_LJVqDAnUFeWn827M9DCw9AiACC7Xb7BeWgOBR9gkfNZ_a77jqSlLPrZtpBf1gvcTvkCezhi6HPlDbIoY9TrPtZ_06qVxViIGPrFmzCmSe92rPeCKhHbx7KhEjIHxXTcKOTMTghD_5gV-OXXi9xiqmjEFEOGmvVWrLqhScHmVHT5gH8oIVDDB6M67YJKJ" />
+                    </div>
+                    <span class="font-label text-[10px] tracking-widest text-secondary uppercase mb-2 block">TIER
+                        II</span>
+                    <h3 class="font-headline text-2xl mb-4 text-on-surface">Signature Suite</h3>
+                    <p class="text-secondary font-light text-sm mb-6 leading-relaxed">A perfect balance of intimacy and
+                        grandeur, featuring a spa-inspired bathroom with a freestanding stone tub.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-sm text-primary tracking-widest">FROM $850 / NIGHT</span>
+                        <a class="text-xs uppercase tracking-[0.2em] font-bold border-b border-outline-variant pb-1 hover:border-primary transition-colors"
+                            href="#">Details</a>
+                    </div>
+                </div>
+                <!-- Terrace Villa -->
+                <div class="group">
+                    <div class="overflow-hidden mb-6">
+                        <img class="w-full aspect-video object-cover transition-transform duration-1000 group-hover:scale-105"
+                            data-alt="Outdoor terrace of a luxury hotel villa featuring a plush daybed and view of a private garden with lush tropical plants"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlH1cly4wu557A2aR51JO6Q-3T5qJvYJrcymzMnAcvaUJAnVRoDV3AJkzb1eB_6M4z3lkovkgRedh3VflhS_8hndLO68MxqfmGYxImhZYaJLumEpdu-BeB0OEjRHD-T7hJ7s9ScZkaB31VMB-aNArgQnMn4gkcjfQNEpP6rI78x3IqzpUk-29EmCf_59hqHCaioSEOhK_132D6B782TCJ_ziBF3JhWu5mU7l4lvZlPb5w0Ktv8qYrl6VMPihwYSENG3jiiic0q7WGg" />
+                    </div>
+                    <span class="font-label text-[10px] tracking-widest text-secondary uppercase mb-2 block">TIER
+                        II</span>
+                    <h3 class="font-headline text-2xl mb-4 text-on-surface">Terrace Villa</h3>
+                    <p class="text-secondary font-light text-sm mb-6 leading-relaxed">Embrace outdoor living with a
+                        sprawling private terrace, rain shower, and a secluded garden alcove.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="font-label text-sm text-primary tracking-widest">FROM $1,200 / NIGHT</span>
+                        <a class="text-xs uppercase tracking-[0.2em] font-bold border-b border-outline-variant pb-1 hover:border-primary transition-colors"
+                            href="#">Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="max-w-3xl mx-auto px-8 py-20">
+        <div class="text-center mb-12">
+            <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-3 block">Reserve Your Stay</span>
+            <h2 class="font-headline text-4xl text-on-surface mb-4">Book a Room</h2>
+            <div class="h-px w-16 bg-primary-container mx-auto"></div>
+        </div>
+        <form id="bookingForm" class="bg-surface-container-low p-10 editorial-shadow space-y-6" onsubmit="handleBooking(event)">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Full Name</label>
+                    <input type="text" required placeholder="Your full name"
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Email Address</label>
+                    <input type="email" required placeholder="your@email.com"
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Phone Number</label>
+                    <input type="tel" required placeholder="+91 00000 00000"
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Room Type</label>
+                    <select required
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer">
+                        <option value="" disabled selected>Select a room</option>
+                        <option value="deluxe">Deluxe Heritage — from $650/night</option>
+                        <option value="signature">Signature Suite — from $850/night</option>
+                        <option value="terrace">Terrace Villa — from $1,200/night</option>
+                        <option value="presidential">Presidential Sanctum — from $2,500/night</option>
+                    </select>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Check-In Date</label>
+                    <input type="date" required
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface focus:outline-none focus:border-primary transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Check-Out Date</label>
+                    <input type="date" required
+                        class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface focus:outline-none focus:border-primary transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Adults</label>
+                    <select class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer">
+                        <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                    </select>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Children</label>
+                    <select class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer">
+                        <option selected>0</option><option>1</option><option>2</option><option>3</option>
+                    </select>
+                </div>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] tracking-widest uppercase text-secondary">Special Requests</label>
+                <textarea rows="3" placeholder="Any special arrangements or preferences..."
+                    class="border-b border-outline-variant bg-transparent py-3 text-sm font-body text-on-surface placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors resize-none"></textarea>
+            </div>
+            <div class="pt-4">
+                <button type="submit"
+                    class="w-full bg-primary text-on-primary py-4 font-label text-xs tracking-widest uppercase transition-all duration-200 hover:bg-[#5d4201] active:scale-95">
+                    Confirm Reservation
+                </button>
+            </div>
+        </form>
+        <div id="successMsg" class="hidden mt-6 text-center py-8 bg-surface-container editorial-shadow">
+            <span class="material-symbols-outlined text-primary text-4xl mb-3 block">check_circle</span>
+            <p class="font-headline text-xl text-on-surface mb-1">Reservation Received</p>
+            <p class="font-body text-sm text-secondary">Our concierge will contact you within 24 hours to confirm your stay.</p>
+        </div>
+    </section>
+    <script>
+        function handleBooking(e) {
+            e.preventDefault();
+            document.getElementById('bookingForm').classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        }
+    </script>
+
+    <!-- Footer Component -->
+    <footer class="bg-stone-100 dark:bg-stone-950 py-20 mt-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 max-w-7xl mx-auto">
+            <div class="flex flex-col">
+                <div class="font-headline text-xl mb-4 text-stone-900">Radhe Krishna</div>
+                <p class="font-body font-light text-stone-500 tracking-wide text-sm max-w-xs">A sanctuary of divine
+                    peace and unparalleled luxury, where every stay is a journey within.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-8">
+                <div class="flex flex-col gap-3">
+                    <a class="font-label text-sm font-light tracking-wide text-stone-500 hover:text-[#C5A059] transition-all"
+                        href="#">The Estate</a>
+                    <a class="font-label text-sm font-light tracking-wide text-stone-900 underline decoration-[#C5A059] underline-offset-8"
+                        href="#">Suites &amp; Villas</a>
+                    <a class="font-label text-sm font-light tracking-wide text-stone-500 hover:text-[#C5A059] transition-all"
+                        href="#">Dining</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <a class="font-label text-sm font-light tracking-wide text-stone-500 hover:text-[#C5A059] transition-all"
+                        href="#">Experience</a>
+                    <a class="font-label text-sm font-light tracking-wide text-stone-500 hover:text-[#C5A059] transition-all"
+                        href="#">Sustainability</a>
+                    <a class="font-label text-sm font-light tracking-wide text-stone-500 hover:text-[#C5A059] transition-all"
+                        href="#">Contact</a>
+                </div>
+            </div>
+            <div class="flex flex-col items-end justify-between">
+                <div class="flex gap-6">
+                    <span
+                        class="material-symbols-outlined text-stone-400 cursor-pointer hover:text-primary">share</span>
+                    <span class="material-symbols-outlined text-stone-400 cursor-pointer hover:text-primary">mail</span>
+                </div>
+                <div class="flex flex-col items-end gap-1 mt-12 md:mt-0">
+                    <p class="font-label text-[10px] text-stone-400 uppercase tracking-widest">© 2024 Radhe Krishna Luxury Hotels. All Rights Reserved.</p>
+                    <p class="font-label text-[10px] text-[#C5A059] uppercase tracking-widest">Developed by Vikas Kumar Yadav</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- BottomNavBar for Mobile -->
+    <nav
+        class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center py-4 px-6 bg-white/90 backdrop-blur-lg border-t border-stone-200/30 z-50 shadow-[0_-10px_40px_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center gap-1 text-stone-400 scale-95 transition-transform">
+            <span class="material-symbols-outlined">home</span>
+            <span class="font-label text-[10px] tracking-widest uppercase">Home</span>
+        </div>
+        <div class="flex flex-col items-center gap-1 text-[#C5A059] font-bold scale-95 transition-transform">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bed</span>
+            <span class="font-label text-[10px] tracking-widest uppercase">Suites</span>
+        </div>
+        <div class="flex flex-col items-center gap-1 text-stone-400 scale-95 transition-transform">
+            <span class="material-symbols-outlined">spa</span>
+            <span class="font-label text-[10px] tracking-widest uppercase">Wellness</span>
+        </div>
+        <div class="flex flex-col items-center gap-1 text-stone-400 scale-95 transition-transform">
+            <span class="material-symbols-outlined">calendar_month</span>
+            <span class="font-label text-[10px] tracking-widest uppercase">Inquiry</span>
+        </div>
+    </nav>
+</body>
+
+</html>
